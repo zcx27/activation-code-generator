@@ -1,0 +1,8 @@
+*.pyc
+__pycache__/
+*.spec
+build/
+dist/
+bin/
+.buildozer/
+.DS_Store
